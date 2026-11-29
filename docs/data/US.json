@@ -5,9 +5,9 @@
   "currency_symbol": "$",
   "data_quality": "full",
   "display_index_name": "S&P 500",
-  "last_updated": "2026-11-28T03:42:19+00:00",
+  "last_updated": "2026-11-29T02:46:56+00:00",
   "latest": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "market": "US",
     "index_level": 7297.490234375,
     "dividend_yield": 0.007900097,
@@ -21,7 +21,7 @@
     "payout_ratio": 0.7785,
     "data_source": "fcfe",
     "growth_source": "Yahoo Finance (SPY/top-15 constituents median \u2014 proxy for S&P Capital IQ consensus)",
-    "updated_at": 1795837323,
+    "updated_at": 1795920392,
     "currency": "USD",
     "implied_cost_of_equity": 0.10358562064856514,
     "implied_erp": 0.05508562064856514,
@@ -47,7 +47,7 @@
   },
   "history": [
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "market": "US",
       "index_level": 7297.490234375,
       "dividend_yield": 0.007900097,
