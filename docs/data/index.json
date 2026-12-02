@@ -3,81 +3,54 @@
     "data_quality": "full",
     "name": "United States",
     "currency": "USD",
-    "last_updated": "2026-12-01T10:22:02+00:00",
-    "latest_date": "2026-12-01",
-    "latest_erp": 0.05673495239852116,
+    "last_updated": "2026-12-02T17:13:24+00:00",
+    "latest_date": "2026-12-02",
+    "latest_erp": 0.055408862965300495,
     "history_count": 1
   },
   "UK": {
     "data_quality": "full",
     "name": "United Kingdom",
     "currency": "GBP",
-    "last_updated": "2026-12-01T10:22:02+00:00",
-    "latest_date": "2026-12-01",
-    "latest_erp": 0.07159545101291065,
+    "last_updated": "2026-12-02T17:13:24+00:00",
+    "latest_date": "2026-12-02",
+    "latest_erp": 0.07018274986687514,
     "history_count": 1
   },
   "EU": {
     "data_quality": "full",
     "name": "Europe (STOXX 600)",
     "currency": "EUR",
-    "last_updated": "2026-12-01T10:22:02+00:00",
-    "latest_date": "2026-12-01",
-    "latest_erp": 0.06760459819174253,
-    "history_count": 1
-  },
-  "JP": {
-    "data_quality": "full",
-    "name": "Japan (TOPIX)",
-    "currency": "JPY",
-    "last_updated": "2026-12-01T10:22:02+00:00",
-    "latest_date": "2026-12-01",
-    "latest_erp": 0.07041665606571565,
-    "history_count": 1
-  },
-  "KR": {
-    "data_quality": "partial",
-    "name": "Korea (KOSPI)",
-    "currency": "KRW",
-    "last_updated": "2026-12-01T10:22:02+00:00",
-    "latest_date": "2026-12-01",
-    "latest_erp": 0.08544766259262923,
+    "last_updated": "2026-12-02T17:13:24+00:00",
+    "latest_date": "2026-12-02",
+    "latest_erp": 0.06614628042097478,
     "history_count": 1
   },
   "IN": {
     "data_quality": "partial",
     "name": "India (NIFTY 50)",
     "currency": "INR",
-    "last_updated": "2026-12-01T10:22:02+00:00",
-    "latest_date": "2026-12-01",
-    "latest_erp": 0.05189366042545404,
+    "last_updated": "2026-12-02T17:13:24+00:00",
+    "latest_date": "2026-12-02",
+    "latest_erp": 0.052568202242520734,
     "history_count": 1
   },
   "TW": {
     "data_quality": "partial",
     "name": "Taiwan (TAIEX)",
     "currency": "TWD",
-    "last_updated": "2026-12-01T10:22:02+00:00",
-    "latest_date": "2026-12-01",
-    "latest_erp": 0.038050733559874164,
+    "last_updated": "2026-12-02T17:13:24+00:00",
+    "latest_date": "2026-12-02",
+    "latest_erp": 0.03846988373001213,
     "history_count": 1
   },
   "CN": {
     "data_quality": "fallback",
     "name": "China (MSCI China)",
     "currency": "CNY",
-    "last_updated": "2026-12-01T10:22:02+00:00",
-    "latest_date": "2026-12-01",
-    "latest_erp": 0.08469130380911273,
-    "history_count": 1
-  },
-  "CN_CSI": {
-    "data_quality": "fallback",
-    "name": "China (CSI 300 onshore)",
-    "currency": "CNY",
-    "last_updated": "2026-12-01T10:22:02+00:00",
-    "latest_date": "2026-12-01",
-    "latest_erp": 0.0550945810342318,
+    "last_updated": "2026-12-02T17:13:24+00:00",
+    "latest_date": "2026-12-02",
+    "latest_erp": 0.08020030696422278,
     "history_count": 1
   }
 }
