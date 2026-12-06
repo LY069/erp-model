@@ -5,9 +5,9 @@
   "currency_symbol": "NT$",
   "data_quality": "partial",
   "display_index_name": "TAIEX",
-  "last_updated": "2026-12-05T03:18:55+00:00",
+  "last_updated": "2026-12-06T02:57:32+00:00",
   "latest": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "market": "TW",
     "index_level": 40963.4609375,
     "dividend_yield": 0.015300000000000001,
@@ -21,7 +21,7 @@
     "payout_ratio": 0.7785,
     "data_source": "fcfe",
     "growth_source": "Yahoo info (top-0 TW constituents median) [FY1 fallback] [FY2 fallback]",
-    "updated_at": 1796440728,
+    "updated_at": 1796525844,
     "currency": "TWD",
     "implied_cost_of_equity": 0.05482628851648545,
     "implied_erp": 0.03882628851648545,
@@ -47,7 +47,7 @@
   },
   "history": [
     {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "market": "TW",
       "index_level": 40963.4609375,
       "dividend_yield": 0.015300000000000001,

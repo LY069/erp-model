@@ -5,9 +5,9 @@
   "currency_symbol": "\u20b9",
   "data_quality": "partial",
   "display_index_name": "NIFTY 50",
-  "last_updated": "2026-12-05T03:18:55+00:00",
+  "last_updated": "2026-12-06T02:57:32+00:00",
   "latest": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "market": "IN",
     "index_level": 25698.900390625,
     "dividend_yield": 0.015,
@@ -21,7 +21,7 @@
     "payout_ratio": 0.7785,
     "data_source": "fcfe",
     "growth_source": "Yahoo info (top-0 IN constituents median) [FY1 fallback] [FY2 fallback]",
-    "updated_at": 1796440727,
+    "updated_at": 1796525844,
     "currency": "INR",
     "implied_cost_of_equity": 0.12628865788656723,
     "implied_erp": 0.05248865788656723,
@@ -47,7 +47,7 @@
   },
   "history": [
     {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "market": "IN",
       "index_level": 25698.900390625,
       "dividend_yield": 0.015,
