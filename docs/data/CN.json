@@ -5,9 +5,9 @@
   "currency_symbol": "\u00a5",
   "data_quality": "fallback",
   "display_index_name": "MSCI China",
-  "last_updated": "2026-12-06T02:57:32+00:00",
+  "last_updated": "2026-12-07T02:59:23+00:00",
   "latest": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "market": "CN",
     "index_level": 46.58000183105469,
     "dividend_yield": 0.0229,
@@ -16,49 +16,49 @@
     "analyst_5yr_growth": 0.07125000000000001,
     "year1_growth": 0.075,
     "year2_growth": 0.0675,
-    "rfr_rate": 0.05232972239361249,
+    "rfr_rate": 0.015529999999999999,
     "trailing_eps": 4.314212256739029,
     "payout_ratio": 0.7785,
     "data_source": "fcfe",
     "growth_source": "Yahoo info (top-0 CN constituents median) [FY1 fallback] [FY2 fallback]",
-    "updated_at": 1796525847,
+    "updated_at": 1796612360,
     "currency": "CNY",
-    "implied_cost_of_equity": 0.13184048201212528,
-    "implied_erp": 0.07951075961851278,
-    "pv_stage1": 14.11408881489117,
-    "terminal_value": 60.305057538563446,
-    "pv_terminal": 32.46591301616352,
+    "implied_cost_of_equity": 0.10020218586840496,
+    "implied_erp": 0.08467218586840496,
+    "pv_stage1": 14.992177106101643,
+    "terminal_value": 50.91927797940006,
+    "pv_terminal": 31.587824724953045,
     "solver_method": "newton",
     "computation_method": "fcfe",
     "annual_growth_rates": [
       0.075,
       0.0675,
-      0.062443240797870836,
-      0.05738648159574167,
-      0.05232972239361249
+      0.050176666666666675,
+      0.03285333333333334,
+      0.015530000000000002
     ],
     "cash_flows": [
       3.6105103100116835,
       3.854219755937472,
-      4.094889728245386,
-      4.329881042271932,
-      4.556462515211387
+      4.047611655891228,
+      4.180589190826108,
+      4.245513740959638
     ]
   },
   "history": [
     {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "market": "CN",
       "index_level": 46.58000183105469,
       "dividend_yield": 0.0229,
       "buyback_yield": 0.005,
       "total_yield": 0.0279,
       "analyst_5yr_growth": 0.07125000000000001,
-      "rfr_rate": 0.05232972239361249,
+      "rfr_rate": 0.015529999999999999,
       "trailing_eps": 4.314212256739029,
       "payout_ratio": 0.7785,
-      "implied_cost_of_equity": 0.13184048201212528,
-      "implied_erp": 0.07951075961851278,
+      "implied_cost_of_equity": 0.10020218586840496,
+      "implied_erp": 0.08467218586840496,
       "method": "fcfe"
     }
   ]
