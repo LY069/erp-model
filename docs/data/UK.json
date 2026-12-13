@@ -5,9 +5,9 @@
   "currency_symbol": "\u00a3",
   "data_quality": "full",
   "display_index_name": "FTSE 100",
-  "last_updated": "2026-12-12T11:41:41+00:00",
+  "last_updated": "2026-12-13T09:25:22+00:00",
   "latest": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "market": "UK",
     "index_level": 10790.900390625,
     "dividend_yield": 0.0311,
@@ -21,7 +21,7 @@
     "payout_ratio": 0.7785,
     "data_source": "fcfe",
     "growth_source": "Yahoo info (top-5 UK constituents median)",
-    "updated_at": 1797075684,
+    "updated_at": 1797153909,
     "currency": "GBP",
     "implied_cost_of_equity": 0.12205598018169263,
     "implied_erp": 0.06866298018169263,
@@ -47,7 +47,7 @@
   },
   "history": [
     {
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "market": "UK",
       "index_level": 10790.900390625,
       "dividend_yield": 0.0311,

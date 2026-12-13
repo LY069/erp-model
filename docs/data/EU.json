@@ -5,9 +5,9 @@
   "currency_symbol": "\u20ac",
   "data_quality": "full",
   "display_index_name": "STOXX 600",
-  "last_updated": "2026-12-12T11:41:41+00:00",
+  "last_updated": "2026-12-13T09:25:22+00:00",
   "latest": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "market": "EU",
     "index_level": 643.6699829101562,
     "dividend_yield": 0.0256,
@@ -21,7 +21,7 @@
     "payout_ratio": 0.7785,
     "data_source": "fcfe",
     "growth_source": "Yahoo info (top-15 EU constituents median)",
-    "updated_at": 1797075689,
+    "updated_at": 1797153912,
     "currency": "EUR",
     "implied_cost_of_equity": 0.10647224469228109,
     "implied_erp": 0.07231315378328108,
@@ -47,7 +47,7 @@
   },
   "history": [
     {
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "market": "EU",
       "index_level": 643.6699829101562,
       "dividend_yield": 0.0256,
