@@ -5,11 +5,11 @@
   "currency_symbol": "\u20b9",
   "data_quality": "partial",
   "display_index_name": "NIFTY 50",
-  "last_updated": "2026-12-13T09:25:22+00:00",
+  "last_updated": "2026-12-14T09:49:39+00:00",
   "latest": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "market": "IN",
-    "index_level": 25921.80078125,
+    "index_level": 25867.75,
     "dividend_yield": 0.015,
     "buyback_yield": 0.003,
     "total_yield": 0.018,
@@ -17,17 +17,17 @@
     "year1_growth": 0.22,
     "year2_growth": 0.198,
     "rfr_rate": 0.0738,
-    "trailing_eps": 1178.7451356836025,
+    "trailing_eps": 1180.0752576683735,
     "payout_ratio": 0.7785,
     "data_source": "fcfe",
     "growth_source": "Yahoo info (top-0 IN constituents median) [FY1 fallback] [FY2 fallback]",
-    "updated_at": 1797153916,
+    "updated_at": 1797241774,
     "currency": "INR",
-    "implied_cost_of_equity": 0.12685451488797875,
-    "implied_erp": 0.05305451488797874,
-    "pv_stage1": 5229.140213362987,
-    "terminal_value": 37597.20663671619,
-    "pv_terminal": 20692.660567887433,
+    "implied_cost_of_equity": 0.12702286279145283,
+    "implied_erp": 0.05322286279145283,
+    "pv_stage1": 5232.684291376467,
+    "terminal_value": 37520.57517596566,
+    "pv_terminal": 20635.065708623977,
     "solver_method": "newton",
     "computation_method": "fcfe",
     "annual_growth_rates": [
@@ -38,27 +38,27 @@
       0.0738
     ],
     "cash_flows": [
-      1119.5367675182151,
-      1341.2050474868217,
-      1551.237757923258,
-      1729.9403476360171,
-      1857.6099452915553
+      1120.800077475691,
+      1342.7184928158779,
+      1552.9882087908445,
+      1731.8924504435497,
+      1859.7061132862837
     ]
   },
   "history": [
     {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "market": "IN",
-      "index_level": 25921.80078125,
+      "index_level": 25867.75,
       "dividend_yield": 0.015,
       "buyback_yield": 0.003,
       "total_yield": 0.018,
       "analyst_5yr_growth": 0.20900000000000002,
       "rfr_rate": 0.0738,
-      "trailing_eps": 1178.7451356836025,
+      "trailing_eps": 1180.0752576683735,
       "payout_ratio": 0.7785,
-      "implied_cost_of_equity": 0.12685451488797875,
-      "implied_erp": 0.05305451488797874,
+      "implied_cost_of_equity": 0.12702286279145283,
+      "implied_erp": 0.05322286279145283,
       "method": "fcfe"
     }
   ]
