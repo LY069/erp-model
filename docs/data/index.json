@@ -3,63 +3,54 @@
     "data_quality": "full",
     "name": "United States",
     "currency": "USD",
-    "last_updated": "2026-12-18T01:11:58+00:00",
-    "latest_date": "2026-12-18",
-    "latest_erp": 0.057948914937719004,
+    "last_updated": "2026-12-19T01:00:33+00:00",
+    "latest_date": "2026-12-19",
+    "latest_erp": 0.05785664785802366,
     "history_count": 1
   },
   "UK": {
     "data_quality": "full",
     "name": "United Kingdom",
     "currency": "GBP",
-    "last_updated": "2026-12-18T01:11:58+00:00",
-    "latest_date": "2026-12-18",
-    "latest_erp": 0.06966482079542366,
+    "last_updated": "2026-12-19T01:00:33+00:00",
+    "latest_date": "2026-12-19",
+    "latest_erp": 0.06908288135353993,
     "history_count": 1
   },
   "EU": {
     "data_quality": "full",
     "name": "Europe (STOXX 600)",
     "currency": "EUR",
-    "last_updated": "2026-12-18T01:11:58+00:00",
-    "latest_date": "2026-12-18",
-    "latest_erp": 0.07401951480208903,
+    "last_updated": "2026-12-19T01:00:33+00:00",
+    "latest_date": "2026-12-19",
+    "latest_erp": 0.07329715560068967,
     "history_count": 1
   },
   "JP": {
     "data_quality": "full",
     "name": "Japan (TOPIX)",
     "currency": "JPY",
-    "last_updated": "2026-12-18T01:11:58+00:00",
-    "latest_date": "2026-12-18",
-    "latest_erp": 0.07305349654548784,
-    "history_count": 1
-  },
-  "KR": {
-    "data_quality": "partial",
-    "name": "Korea (KOSPI)",
-    "currency": "KRW",
-    "last_updated": "2026-12-18T01:11:58+00:00",
-    "latest_date": "2026-12-18",
-    "latest_erp": 0.14075502309081472,
+    "last_updated": "2026-12-19T01:00:33+00:00",
+    "latest_date": "2026-12-19",
+    "latest_erp": 0.07497196774197032,
     "history_count": 1
   },
   "IN": {
     "data_quality": "partial",
     "name": "India (NIFTY 50)",
     "currency": "INR",
-    "last_updated": "2026-12-18T01:11:58+00:00",
-    "latest_date": "2026-12-18",
-    "latest_erp": 0.053742810177028866,
+    "last_updated": "2026-12-19T01:00:33+00:00",
+    "latest_date": "2026-12-19",
+    "latest_erp": 0.05345308977050073,
     "history_count": 1
   },
   "TW": {
     "data_quality": "partial",
     "name": "Taiwan (TAIEX)",
     "currency": "TWD",
-    "last_updated": "2026-12-18T01:11:58+00:00",
-    "latest_date": "2026-12-18",
-    "latest_erp": 0.04137966572086107,
+    "last_updated": "2026-12-19T01:00:33+00:00",
+    "latest_date": "2026-12-19",
+    "latest_erp": 0.04156468221838646,
     "history_count": 1
   }
 }
