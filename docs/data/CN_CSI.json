@@ -5,9 +5,9 @@
   "currency_symbol": "\u00a5",
   "data_quality": "fallback",
   "display_index_name": "CSI 300 (ETF unit, 510300.SS)",
-  "last_updated": "2026-12-20T00:25:54+00:00",
+  "last_updated": "2026-12-21T00:53:52+00:00",
   "latest": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "market": "CN_CSI",
     "index_level": 4.069399833679199,
     "dividend_yield": 0.030225587316838817,
@@ -16,49 +16,49 @@
     "analyst_5yr_growth": 0.07755260666102569,
     "year1_growth": 0.036000000000000004,
     "year2_growth": 0.11910521332205137,
-    "rfr_rate": 0.052262961313230154,
+    "rfr_rate": 0.05095932195853477,
     "trailing_eps": 0.23937646080465877,
     "payout_ratio": 0.7785,
     "data_source": "fcfe",
     "growth_source": "Yahoo info (top-10 CN_CSI constituents median)",
-    "updated_at": 1797726354,
+    "updated_at": 1797814431,
     "currency": "CNY",
-    "implied_cost_of_equity": 0.10547072013485011,
-    "implied_erp": 0.05320775882161995,
-    "pv_stage1": 0.8596637210869482,
-    "terminal_value": 5.299141903845205,
-    "pv_terminal": 3.209736112592251,
+    "implied_cost_of_equity": 0.10428962617407048,
+    "implied_erp": 0.05333030421553571,
+    "pv_stage1": 0.8617183092674624,
+    "terminal_value": 5.267520137362484,
+    "pv_terminal": 3.207681524411738,
     "solver_method": "newton",
     "computation_method": "fcfe",
     "annual_growth_rates": [
       0.036000000000000004,
       0.11910521332205137,
-      0.09682446265244431,
-      0.07454371198283724,
-      0.05226296131323016
+      0.09638991620087917,
+      0.07367461907970697,
+      0.05095932195853477
     ],
     "cash_flows": [
       0.1930633394269382,
       0.2160581896540513,
-      0.23697790776896474,
-      0.2546431206719898,
-      0.2679515242363502
+      0.236884020449319,
+      0.2543363604219921,
+      0.2672971688984983
     ]
   },
   "history": [
     {
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "market": "CN_CSI",
       "index_level": 4.069399833679199,
       "dividend_yield": 0.030225587316838817,
       "buyback_yield": 0.003,
       "total_yield": 0.03322558731683882,
       "analyst_5yr_growth": 0.07755260666102569,
-      "rfr_rate": 0.052262961313230154,
+      "rfr_rate": 0.05095932195853477,
       "trailing_eps": 0.23937646080465877,
       "payout_ratio": 0.7785,
-      "implied_cost_of_equity": 0.10547072013485011,
-      "implied_erp": 0.05320775882161995,
+      "implied_cost_of_equity": 0.10428962617407048,
+      "implied_erp": 0.05333030421553571,
       "method": "fcfe"
     }
   ]
