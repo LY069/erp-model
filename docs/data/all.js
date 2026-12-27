@@ -8,9 +8,9 @@ window.__ERP_SNAPSHOT__ = {
     "currency_symbol": "$",
     "data_quality": "full",
     "display_index_name": "S&P 500",
-    "last_updated": "2026-12-26T02:01:09+00:00",
+    "last_updated": "2026-12-27T01:09:45+00:00",
     "latest": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "market": "US",
       "index_level": 7430.93017578125,
       "dividend_yield": 0.0077092755,
@@ -24,7 +24,7 @@ window.__ERP_SNAPSHOT__ = {
       "payout_ratio": 0.7785,
       "data_source": "fcfe",
       "growth_source": "Yahoo Finance (SPY/top-15 constituents median \u2014 proxy for S&P Capital IQ consensus)",
-      "updated_at": 1798250436,
+      "updated_at": 1798333771,
       "currency": "USD",
       "implied_cost_of_equity": 0.10802499243734306,
       "implied_erp": 0.05782499243734307,
@@ -50,7 +50,7 @@ window.__ERP_SNAPSHOT__ = {
     },
     "history": [
       {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "market": "US",
         "index_level": 7430.93017578125,
         "dividend_yield": 0.0077092755,
@@ -73,9 +73,9 @@ window.__ERP_SNAPSHOT__ = {
     "currency_symbol": "\u00a3",
     "data_quality": "full",
     "display_index_name": "FTSE 100",
-    "last_updated": "2026-12-26T02:01:09+00:00",
+    "last_updated": "2026-12-27T01:09:45+00:00",
     "latest": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "market": "UK",
       "index_level": 10938.0,
       "dividend_yield": 0.0311,
@@ -89,7 +89,7 @@ window.__ERP_SNAPSHOT__ = {
       "payout_ratio": 0.7785,
       "data_source": "fcfe",
       "growth_source": "Yahoo info (top-5 UK constituents median)",
-      "updated_at": 1798250441,
+      "updated_at": 1798333772,
       "currency": "GBP",
       "implied_cost_of_equity": 0.11798507479318364,
       "implied_erp": 0.06601107479318363,
@@ -115,7 +115,7 @@ window.__ERP_SNAPSHOT__ = {
     },
     "history": [
       {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "market": "UK",
         "index_level": 10938.0,
         "dividend_yield": 0.0311,
@@ -138,9 +138,9 @@ window.__ERP_SNAPSHOT__ = {
     "currency_symbol": "\u20ac",
     "data_quality": "full",
     "display_index_name": "STOXX 600",
-    "last_updated": "2026-12-26T02:01:09+00:00",
+    "last_updated": "2026-12-27T01:09:45+00:00",
     "latest": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "market": "EU",
       "index_level": 658.6099853515625,
       "dividend_yield": 0.0256,
@@ -154,7 +154,7 @@ window.__ERP_SNAPSHOT__ = {
       "payout_ratio": 0.7785,
       "data_source": "fcfe",
       "growth_source": "Yahoo info (top-15 EU constituents median)",
-      "updated_at": 1798250447,
+      "updated_at": 1798333775,
       "currency": "EUR",
       "implied_cost_of_equity": 0.10391521003687548,
       "implied_erp": 0.07096021003687548,
@@ -180,7 +180,7 @@ window.__ERP_SNAPSHOT__ = {
     },
     "history": [
       {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "market": "EU",
         "index_level": 658.6099853515625,
         "dividend_yield": 0.0256,
@@ -203,9 +203,9 @@ window.__ERP_SNAPSHOT__ = {
     "currency_symbol": "\u00a5",
     "data_quality": "full",
     "display_index_name": "TOPIX",
-    "last_updated": "2026-12-26T02:01:09+00:00",
+    "last_updated": "2026-12-27T01:09:45+00:00",
     "latest": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "market": "JP",
       "index_level": 411.20001220703125,
       "dividend_yield": 0.0194,
@@ -219,7 +219,7 @@ window.__ERP_SNAPSHOT__ = {
       "payout_ratio": 0.7785,
       "data_source": "fcfe",
       "growth_source": "Yahoo info (top-15 JP constituents median)",
-      "updated_at": 1798250453,
+      "updated_at": 1798333778,
       "currency": "JPY",
       "implied_cost_of_equity": 0.10030409349600054,
       "implied_erp": 0.07390409349600055,
@@ -245,7 +245,7 @@ window.__ERP_SNAPSHOT__ = {
     },
     "history": [
       {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "market": "JP",
         "index_level": 411.20001220703125,
         "dividend_yield": 0.0194,
@@ -268,9 +268,9 @@ window.__ERP_SNAPSHOT__ = {
     "currency_symbol": "\u20a9",
     "data_quality": "partial",
     "display_index_name": "KOSPI",
-    "last_updated": "2026-12-26T02:01:09+00:00",
+    "last_updated": "2026-12-27T01:09:45+00:00",
     "latest": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "market": "KR",
       "index_level": 5246.43017578125,
       "dividend_yield": 0.013999999999999999,
@@ -284,7 +284,7 @@ window.__ERP_SNAPSHOT__ = {
       "payout_ratio": 0.7785,
       "data_source": "fcfe",
       "growth_source": "Yahoo info (top-0 KR constituents median) [FY1 fallback] [FY2 fallback]",
-      "updated_at": 1798250455,
+      "updated_at": 1798333779,
       "currency": "KRW",
       "implied_cost_of_equity": 0.1820867005305798,
       "implied_erp": 0.1430667005305798,
@@ -310,7 +310,7 @@ window.__ERP_SNAPSHOT__ = {
     },
     "history": [
       {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "market": "KR",
         "index_level": 5246.43017578125,
         "dividend_yield": 0.013999999999999999,
@@ -333,9 +333,9 @@ window.__ERP_SNAPSHOT__ = {
     "currency_symbol": "\u20b9",
     "data_quality": "partial",
     "display_index_name": "NIFTY 50",
-    "last_updated": "2026-12-26T02:01:09+00:00",
+    "last_updated": "2026-12-27T01:09:45+00:00",
     "latest": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "market": "IN",
       "index_level": 25280.400390625,
       "dividend_yield": 0.015,
@@ -345,17 +345,17 @@ window.__ERP_SNAPSHOT__ = {
       "year1_growth": 0.22,
       "year2_growth": 0.198,
       "rfr_rate": 0.0728,
-      "trailing_eps": 1179.1418516256788,
+      "trailing_eps": 1178.2026817027277,
       "payout_ratio": 0.7785,
       "data_source": "fcfe",
       "growth_source": "Yahoo info (top-0 IN constituents median) [FY1 fallback] [FY2 fallback]",
-      "updated_at": 1798250458,
+      "updated_at": 1798333780,
       "currency": "INR",
-      "implied_cost_of_equity": 0.12729313541377685,
-      "implied_erp": 0.054493135413776844,
-      "pv_stage1": 5221.653043318658,
-      "terminal_value": 36516.41383110957,
-      "pv_terminal": 20058.747347306333,
+      "implied_cost_of_equity": 0.1272503862399192,
+      "implied_erp": 0.054450386239919185,
+      "pv_stage1": 5218.09018691676,
+      "terminal_value": 36515.9753400893,
+      "pv_terminal": 20062.310203708228,
       "solver_method": "newton",
       "computation_method": "fcfe",
       "annual_growth_rates": [
@@ -366,16 +366,16 @@ window.__ERP_SNAPSHOT__ = {
         0.0728
       ],
       "cash_flows": [
-        1119.913556418521,
-        1341.656440589388,
-        1551.3126203721567,
-        1728.9896258254475,
-        1854.8600705855401
+        1119.0215610007997,
+        1340.587830078958,
+        1550.0770216592966,
+        1727.6125098733414,
+        1853.3827005921205
       ]
     },
     "history": [
       {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "market": "IN",
         "index_level": 25280.400390625,
         "dividend_yield": 0.015,
@@ -383,10 +383,10 @@ window.__ERP_SNAPSHOT__ = {
         "total_yield": 0.018,
         "analyst_5yr_growth": 0.20900000000000002,
         "rfr_rate": 0.0728,
-        "trailing_eps": 1179.1418516256788,
+        "trailing_eps": 1178.2026817027277,
         "payout_ratio": 0.7785,
-        "implied_cost_of_equity": 0.12729313541377685,
-        "implied_erp": 0.054493135413776844,
+        "implied_cost_of_equity": 0.1272503862399192,
+        "implied_erp": 0.054450386239919185,
         "method": "fcfe"
       }
     ]
@@ -398,9 +398,9 @@ window.__ERP_SNAPSHOT__ = {
     "currency_symbol": "NT$",
     "data_quality": "partial",
     "display_index_name": "TAIEX",
-    "last_updated": "2026-12-26T02:01:09+00:00",
+    "last_updated": "2026-12-27T01:09:45+00:00",
     "latest": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "market": "TW",
       "index_level": 38040.01953125,
       "dividend_yield": 0.0165,
@@ -414,7 +414,7 @@ window.__ERP_SNAPSHOT__ = {
       "payout_ratio": 0.7785,
       "data_source": "fcfe",
       "growth_source": "Yahoo info (top-0 TW constituents median) [FY1 fallback] [FY2 fallback]",
-      "updated_at": 1798250460,
+      "updated_at": 1798333780,
       "currency": "TWD",
       "implied_cost_of_equity": 0.05791109842367166,
       "implied_erp": 0.04191109842367166,
@@ -440,7 +440,7 @@ window.__ERP_SNAPSHOT__ = {
     },
     "history": [
       {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "market": "TW",
         "index_level": 38040.01953125,
         "dividend_yield": 0.0165,
@@ -463,9 +463,9 @@ window.__ERP_SNAPSHOT__ = {
     "currency_symbol": "\u00a5",
     "data_quality": "fallback",
     "display_index_name": "MSCI China",
-    "last_updated": "2026-12-26T02:01:09+00:00",
+    "last_updated": "2026-12-27T01:09:45+00:00",
     "latest": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "market": "CN",
       "index_level": 47.599998474121094,
       "dividend_yield": 0.0229,
@@ -474,49 +474,114 @@ window.__ERP_SNAPSHOT__ = {
       "analyst_5yr_growth": 0.07125000000000001,
       "year1_growth": 0.075,
       "year2_growth": 0.0675,
-      "rfr_rate": 0.050199999999999995,
+      "rfr_rate": 0.052111194054920644,
       "trailing_eps": 4.31421268236464,
       "payout_ratio": 0.7785,
       "data_source": "fcfe",
       "growth_source": "Yahoo info (top-0 CN constituents median) [FY1 fallback] [FY2 fallback]",
-      "updated_at": 1798250463,
+      "updated_at": 1798333782,
       "currency": "CNY",
-      "implied_cost_of_equity": 0.1282927995767489,
-      "implied_erp": 0.07809279957674892,
-      "pv_stage1": 14.224625315787291,
-      "terminal_value": 61.02885376370895,
-      "pv_terminal": 33.37537315833378,
+      "implied_cost_of_equity": 0.1299517409222233,
+      "implied_erp": 0.07784054686730266,
+      "pv_stage1": 14.180162326525764,
+      "terminal_value": 61.560734703207764,
+      "pv_terminal": 33.41983614759535,
       "solver_method": "newton",
       "computation_method": "fcfe",
       "annual_growth_rates": [
         0.075,
         0.0675,
-        0.061733333333333335,
-        0.055966666666666665,
-        0.050199999999999995
+        0.062370398018306884,
+        0.057240796036613764,
+        0.052111194054920644
       ],
       "cash_flows": [
         3.6105106662124373,
         3.8542201361817763,
-        4.092153992588731,
-        4.321178211040614,
-        4.5381013572348525
+        4.094609380125606,
+        4.328988080502981,
+        4.55457681842751
       ]
     },
     "history": [
       {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "market": "CN",
         "index_level": 47.599998474121094,
         "dividend_yield": 0.0229,
         "buyback_yield": 0.005,
         "total_yield": 0.0279,
         "analyst_5yr_growth": 0.07125000000000001,
-        "rfr_rate": 0.050199999999999995,
+        "rfr_rate": 0.052111194054920644,
         "trailing_eps": 4.31421268236464,
         "payout_ratio": 0.7785,
-        "implied_cost_of_equity": 0.1282927995767489,
-        "implied_erp": 0.07809279957674892,
+        "implied_cost_of_equity": 0.1299517409222233,
+        "implied_erp": 0.07784054686730266,
+        "method": "fcfe"
+      }
+    ]
+  },
+  "CN_CSI": {
+    "market": "CN_CSI",
+    "name": "China (CSI 300 onshore)",
+    "currency": "CNY",
+    "currency_symbol": "\u00a5",
+    "data_quality": "fallback",
+    "display_index_name": "CSI 300 (ETF unit, 510300.SS)",
+    "last_updated": "2026-12-27T01:09:45+00:00",
+    "latest": {
+      "date": "2026-12-27",
+      "market": "CN_CSI",
+      "index_level": 3.9779999256134033,
+      "dividend_yield": 0.030920060910014605,
+      "buyback_yield": 0.003,
+      "total_yield": 0.03392006091001461,
+      "analyst_5yr_growth": 0.07755257751577403,
+      "year1_growth": 0.036000000000000004,
+      "year2_growth": 0.11910515503154806,
+      "rfr_rate": 0.052111194054920644,
+      "trailing_eps": 0.23399999562431784,
+      "payout_ratio": 0.7785,
+      "data_source": "fcfe",
+      "growth_source": "Yahoo info (top-10 CN_CSI constituents median)",
+      "updated_at": 1798333785,
+      "currency": "CNY",
+      "implied_cost_of_equity": 0.10533319293197888,
+      "implied_erp": 0.05322199887705823,
+      "pv_stage1": 0.8405888542964836,
+      "terminal_value": 5.176515094410266,
+      "pv_terminal": 3.1374110713169197,
+      "solver_method": "newton",
+      "computation_method": "fcfe",
+      "annual_growth_rates": [
+        0.036000000000000004,
+        0.11910515503154806,
+        0.09677383470600559,
+        0.07444251438046312,
+        0.05211119405492065
+      ],
+      "cash_flows": [
+        0.18872708047089856,
+        0.21120544864903634,
+        0.23164460982560597,
+        0.2488888170237054,
+        0.26185871046572734
+      ]
+    },
+    "history": [
+      {
+        "date": "2026-12-27",
+        "market": "CN_CSI",
+        "index_level": 3.9779999256134033,
+        "dividend_yield": 0.030920060910014605,
+        "buyback_yield": 0.003,
+        "total_yield": 0.03392006091001461,
+        "analyst_5yr_growth": 0.07755257751577403,
+        "rfr_rate": 0.052111194054920644,
+        "trailing_eps": 0.23399999562431784,
+        "payout_ratio": 0.7785,
+        "implied_cost_of_equity": 0.10533319293197888,
+        "implied_erp": 0.05322199887705823,
         "method": "fcfe"
       }
     ]

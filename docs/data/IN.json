@@ -5,9 +5,9 @@
   "currency_symbol": "\u20b9",
   "data_quality": "partial",
   "display_index_name": "NIFTY 50",
-  "last_updated": "2026-12-26T02:01:09+00:00",
+  "last_updated": "2026-12-27T01:09:45+00:00",
   "latest": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "market": "IN",
     "index_level": 25280.400390625,
     "dividend_yield": 0.015,
@@ -17,17 +17,17 @@
     "year1_growth": 0.22,
     "year2_growth": 0.198,
     "rfr_rate": 0.0728,
-    "trailing_eps": 1179.1418516256788,
+    "trailing_eps": 1178.2026817027277,
     "payout_ratio": 0.7785,
     "data_source": "fcfe",
     "growth_source": "Yahoo info (top-0 IN constituents median) [FY1 fallback] [FY2 fallback]",
-    "updated_at": 1798250458,
+    "updated_at": 1798333780,
     "currency": "INR",
-    "implied_cost_of_equity": 0.12729313541377685,
-    "implied_erp": 0.054493135413776844,
-    "pv_stage1": 5221.653043318658,
-    "terminal_value": 36516.41383110957,
-    "pv_terminal": 20058.747347306333,
+    "implied_cost_of_equity": 0.1272503862399192,
+    "implied_erp": 0.054450386239919185,
+    "pv_stage1": 5218.09018691676,
+    "terminal_value": 36515.9753400893,
+    "pv_terminal": 20062.310203708228,
     "solver_method": "newton",
     "computation_method": "fcfe",
     "annual_growth_rates": [
@@ -38,16 +38,16 @@
       0.0728
     ],
     "cash_flows": [
-      1119.913556418521,
-      1341.656440589388,
-      1551.3126203721567,
-      1728.9896258254475,
-      1854.8600705855401
+      1119.0215610007997,
+      1340.587830078958,
+      1550.0770216592966,
+      1727.6125098733414,
+      1853.3827005921205
     ]
   },
   "history": [
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "market": "IN",
       "index_level": 25280.400390625,
       "dividend_yield": 0.015,
@@ -55,10 +55,10 @@
       "total_yield": 0.018,
       "analyst_5yr_growth": 0.20900000000000002,
       "rfr_rate": 0.0728,
-      "trailing_eps": 1179.1418516256788,
+      "trailing_eps": 1178.2026817027277,
       "payout_ratio": 0.7785,
-      "implied_cost_of_equity": 0.12729313541377685,
-      "implied_erp": 0.054493135413776844,
+      "implied_cost_of_equity": 0.1272503862399192,
+      "implied_erp": 0.054450386239919185,
       "method": "fcfe"
     }
   ]
