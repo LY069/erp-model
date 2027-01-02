@@ -3,63 +3,81 @@
     "data_quality": "full",
     "name": "United States",
     "currency": "USD",
-    "last_updated": "2027-01-01T02:23:51+00:00",
-    "latest_date": "2027-01-01",
-    "latest_erp": 0.057774445483696306,
-    "history_count": 1
+    "last_updated": "2027-01-02T02:25:01+00:00",
+    "latest_date": "2025-12-31",
+    "latest_erp": 0.03593772219115964,
+    "history_count": 65
   },
   "UK": {
     "data_quality": "full",
     "name": "United Kingdom",
     "currency": "GBP",
-    "last_updated": "2027-01-01T02:23:51+00:00",
-    "latest_date": "2027-01-01",
-    "latest_erp": 0.06862934598350573,
+    "last_updated": "2027-01-02T02:25:01+00:00",
+    "latest_date": "2027-01-02",
+    "latest_erp": 0.048715445613399515,
     "history_count": 1
   },
   "EU": {
     "data_quality": "full",
     "name": "Europe (STOXX 600)",
     "currency": "EUR",
-    "last_updated": "2027-01-01T02:23:51+00:00",
-    "latest_date": "2027-01-01",
-    "latest_erp": 0.0709594311331905,
+    "last_updated": "2027-01-02T02:25:01+00:00",
+    "latest_date": "2027-01-02",
+    "latest_erp": 0.0516743545887382,
     "history_count": 1
   },
   "JP": {
     "data_quality": "full",
     "name": "Japan (TOPIX)",
     "currency": "JPY",
-    "last_updated": "2027-01-01T02:23:51+00:00",
-    "latest_date": "2027-01-01",
-    "latest_erp": 0.07383447306401011,
+    "last_updated": "2027-01-02T02:25:01+00:00",
+    "latest_date": "2027-01-02",
+    "latest_erp": 0.049712670094676066,
     "history_count": 1
   },
   "KR": {
     "data_quality": "partial",
     "name": "Korea (KOSPI)",
     "currency": "KRW",
-    "last_updated": "2027-01-01T02:23:51+00:00",
-    "latest_date": "2027-01-01",
-    "latest_erp": 0.14694669113616995,
+    "last_updated": "2027-01-02T02:25:01+00:00",
+    "latest_date": "2027-01-02",
+    "latest_erp": 0.049848109248781705,
     "history_count": 1
   },
   "IN": {
     "data_quality": "partial",
     "name": "India (NIFTY 50)",
     "currency": "INR",
-    "last_updated": "2027-01-01T02:23:51+00:00",
-    "latest_date": "2027-01-01",
-    "latest_erp": 0.05458070412484592,
+    "last_updated": "2027-01-02T02:25:01+00:00",
+    "latest_date": "2027-01-02",
+    "latest_erp": 0.06845973278810732,
     "history_count": 1
   },
   "TW": {
     "data_quality": "partial",
     "name": "Taiwan (TAIEX)",
     "currency": "TWD",
-    "last_updated": "2027-01-01T02:23:51+00:00",
-    "latest_date": "2027-01-01",
-    "latest_erp": 0.04089968392655445,
+    "last_updated": "2027-01-02T02:25:01+00:00",
+    "latest_date": "2027-01-02",
+    "latest_erp": 0.0570158377772209,
+    "history_count": 1
+  },
+  "CN": {
+    "data_quality": "fallback",
+    "name": "China (MSCI China)",
+    "currency": "CNY",
+    "last_updated": "2027-01-02T02:25:01+00:00",
+    "latest_date": "2027-01-02",
+    "latest_erp": 0.05395767632087488,
+    "history_count": 1
+  },
+  "CN_CSI": {
+    "data_quality": "fallback",
+    "name": "China (CSI 300 onshore)",
+    "currency": "CNY",
+    "last_updated": "2027-01-02T02:25:01+00:00",
+    "latest_date": "2027-01-02",
+    "latest_erp": 0.053957676320874864,
     "history_count": 1
   }
 }
